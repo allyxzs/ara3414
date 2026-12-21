@@ -1,0 +1,33 @@
+{
+ "n": 3414,
+ "name": "Leafy Greens Care Coach",
+ "function": "plans a gentle care routine for lettuce heads: sessions, minutes per plant and review time",
+ "palette": "#84cc16",
+ "layout": "bench",
+ "port": 34140,
+ "defaults": [
+  3.0,
+  15.0,
+  24.0,
+  20.0
+ ],
+ "result": [
+  0.75,
+  1.88,
+  9.0,
+  12.0
+ ],
+ "inputs": [
+  "Care sessions per week",
+  "Minutes per session",
+  "Plants to care for",
+  "Review / notes share (%)"
+ ],
+ "outputs": [
+  "Care hours per week",
+  "Minutes per plant per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #84cc1650 24 24 52 24 96 #84cc1668 94 94 66 96 20Z M28 92 #84cc1648 62 70 42 92 26\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\"/></svg>"
+}
