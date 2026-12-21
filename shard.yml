@@ -1,0 +1,10 @@
+name: ara3414
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leafy Greens Care Coach — plans a gentle care routine for lettuce heads: sessions, minutes per plant and review time (ARA 3414, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3414:
+    main: src/main.cr
